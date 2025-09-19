@@ -1,1 +1,6 @@
-# SC_302_Documentacion_MT_Diego
+# SC\_302\_Documentacion\_MT\_Diego
+
+
+
+Esta es mi primera practica con GitHub
+
